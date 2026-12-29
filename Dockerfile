@@ -1,4 +1,4 @@
-FROM nginxproxy/acme-companion:2.8.3
+FROM nginxproxy/acme-companion:2.8.4
 
 LABEL maintainer "Dschinghis Kahn"
 
